@@ -1,5 +1,9 @@
 # TaskAccess: AI task eligibility from Nigeria
 
+**Live checker:** https://dirichiakujuobi-ctrl.github.io/ai-task-eligibility-checker/
+
+
+
 **Can I do this AI task from Nigeria?** TaskAccess is a small, free checker that puts current platform evidence, location rules, sign-up status and official links in one place. It is built to help people check before they spend hours on an application or trust a viral pay claim.
 
 ## Use it
